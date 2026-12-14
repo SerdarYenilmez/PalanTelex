@@ -1,0 +1,19 @@
+{
+  "name": "palantelex-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PalanTelex core parsing engine: classifier, specialized parsers, aviation guards and master flight store. Framework-free so it can be reused by the Vite/React UI and the Capacitor iOS shell.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tests",
+    "build:airports": "py scripts/build_airports.py"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
+

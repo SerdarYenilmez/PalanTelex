@@ -1,0 +1,200 @@
+=====PAGE 1=====
+
+
+
+
+
+
+
+
+
+
+                                      4774-9,LEG              1,OE-IXK,0068,SAW-CDG,PRA#6255132                                                ,VSL:305304637258
+
+
+
+     Pos    ULD            CD       Weight Dest CB    Service CD  Load CD     Pkg Dests   Remarks         CONS#        Hgt  Src  Route                            Screen Method             Security Seal
+
+       A       PAG28781FX    SV      1690 CDGH  10    IN1,IPE,IEB,TNT SLD,CSS RIXA,NRNA,LIS W1 W2         547245300354 B27  S
+                                                      ,IBX,ICP,IPF            T8,SKGA,HRTA,
+                                                                              RTMA,ZRHC,QE
+                                                                              WA,XQBA,HEL
+                                                                              B,DUBC,TLSB
+       B       SAA32054FX    SV      1350 CDGH  10    IN1,IPE,IBX,TN SLD,CSS  SATA,XWLD,A SPSS            547245300940 ---  S
+                                                      T,IEB,IDE,IDC,I         USTG,SCFA,ZM
+                                                      CP                      UT8,QFOA,NTE
+                                                                              B,CFDA,DETA,
+                                                                              NUEN,FEPA,AD
+                                                                              JA
+       C       SAA34396FX    SV       835 CDGH  10    IPE,TNT,IEB,IPF SLD,CSS SXBA,BSMAG,Q HWT            547332786397 ---  S
+                                                                              EWA,ENSB,MA
+                                                                              NRT
+       D       AAA10582FX    SV      1980 CDGH  10    IPE,IEB,IBX,TN SLD,CSS,ELB CNDA,QQCA,ZR W1W2        547333831301 ---  S
+                                                      T,IEF                   HA,ADXA,OKC
+                                                                              A,NCLT8,SDMA
+                                                                              ,INSA,FSSA,YR
+                                                                              OAG,EMURG,N
+                                                                              RNA
+       E       SAA36206FX    SV      1925 MEMNZ 10    IPE,IBX,IPF SLD,CSS     LMTA,EGXA,PH US             547329978479 ---  S
+                                                                              FA,MESQG,LIN
+                                                                              DG,JDMA,WOR
+                                                                              CG,JGXA,ARXA
+                                                                              ,TADA,RCHMG,
+                                                                              SSIA
+       F       SAA30207FX    SV      1825 CDGH  10    IPE,IEB,TNT,IB SLD,CSS  TKAA,JAINL,ZG W1W2          547329979085 ---  S
+                                                      X                       HA,ZQCA,MRY
+                                                                              A,XPVA,MAHT8
+                                                                              ,ZRZA,SXJA,OM
+                                                                              AHG,HAJN,BCT
+                                                                              A
+       G       SAA36778FX    SV      2880 CDGH  10    IPE,IPF,IEF,TNT SLD,CSS DTWRT,YWGR  HWT             547245601922 ---  S
+                                                                              T,AZGA,QPLA,C
+                                                                              LLA,TUSR,NOT
+                                                                              A,DGNA,QFWA,
+                                                                              ALTOG,FSSA,M
+                                                                              IART
+       H       SAA32363FX    SV      1810 MEMNZ 10    IPE,IBX,IPF SLD,CSS     ORHA,MEOA,B US              547245299195 ---  S
+                                                                              DFA,WICHG,SW
+                                                                              FA,RCHMG,LW
+                                                                              OOG,GRKA,MT
+                                                                              PA,TPFA,DPAA,
+                                                                              ZMLA
+       J       AAA10618FX    SV      2220 MEMNZ 10    IN1,IPE,IBX SLD,CSS     SPARG,MESQG, US             547245292992 ---  S
+                                                                              ANDA,MERA,FT
+                                                                              YA,MTPA,ESPA,
+                                                                              PUOA,CHASG,
+                                                                              WLSNG,SBPA,P
+                                                                              TKA
+     Report generated by: 4449306, Mon Oct 12 16:16:07 EET 2026                                 All paper copies are for REFERENCE ONLY                                                                           Page 1
+=====PAGE 2=====
+
+
+
+
+
+
+
+
+
+
+                                      4774-9,LEG              1,OE-IXK,0068,SAW-CDG,PRA#6255132                                                ,VSL:305304637258
+
+
+
+     Pos    ULD            CD       Weight Dest CB    Service CD  Load CD     Pkg Dests   Remarks         CONS#        Hgt  Src  Route                            Screen Method             Security Seal
+
+       K       SAA33243FX    SV      1745 CDGH  10    IN1,IPE,IEB,TNT SLD,CSS TKAA,AUHA,VI W1W2           547329142682 ---  S
+                                                      ,IBX                    EA,GRQA,NGZA
+                                                                              ,LNZN,JGXA,EN
+                                                                              SB,BGIA,WTBA,
+                                                                              ZOJA,RTMT8
+       L       PAG27306FX    SV      1540 CDGH  10    IPE,IEB,IBX,TN SLD,CSS  GLEA,MELA,XH W1 W2          547245300115 B27  S
+                                                      T                       UA,AUHA,SECA
+                                                                              G,ZMUA,ZRHA,
+                                                                              JEDA,DUBA,WT
+                                                                              BA,ZQHA,XQB
+                                                                              A
+       M       AKE62957FX    SV       580 MEMNZ 10    IPE         SLD,CSS     SPARG,MESQG, US             547245299839 ---  S
+                                                                              CLDA,RBKA,M
+                                                                              KCAG,JWSA,MS
+                                                                              YAG,DACA,GA
+                                                                              MA,SDMA
+       F1      VOID
+       F2      VOID
+       F3      BLK000343     NT       242 CDGH  10    IPE,IEB     SLD,CSS     ALBAG,ATHA,B SAWAPR3004     547312879639 ---  S
+                                                                              VAA,CCRA,CSN
+                                                                              A,LANA,NHILG,
+                                                                              NHKA,PERA,RK
+                                                                              FDG,XPVA,ZVR
+                                                                              A
+       F3      BLK000342     NT       225 CDGH  10    IN1,IPE,IBX,IEB, SLD,CSS ATHA,BFEA,CA SAWAPR2611    547312879282 ---  S
+                                                      TNT                     SA,EAUCG,ERQ
+                                                                              A,KIVA,MTCA,P
+                                                                              ERA,PITTG,SFR
+                                                                              NG,SSFNG,WIFS
+                                                                              G
+       F3      BLK000347     NT        36 CDGH  10    ADG,IPE,CAO SLD,CSS,RFL ROZA        DG              547327788200 ---  B
+       F3      BLK000341     NT       246 CDGH  10    IPE,IBX     SLD,CSS     BOGA,MASPG, SAWAPR 0814     547312879032 ---  S
+                                                                              MERA,MESQG,
+                                                                              MGEA,NFTWG,
+                                                                              OTSA,SDMA,TD
+                                                                              ALG,WGOA,YB
+                                                                              YAG,ZWIA
+       A1      BLK000346     NT       234 CDGH  10    IPE,IEB,IBX,TN SLD,CSS  COEA,DRSA,FY SAWAPR2882     547312880974 ---  S
+                                                      T                       TVG,HAJA,HZL
+                                                                              A,MADA,MNTL
+                                                                              G,NGBA,RHVA,
+                                                                              SHVAG,WAWA,
+                                                                              ZMLA
+       A1      BLK000345     NT       302 CDGH  10    IEB,IPE     SLD,CSS     DENA,DEOA,FL SAWAPR0885     547312880713 ---  S
+                                                                              CA,ILMA,JCIA,
+                                                                              KQAA,PALMG,
+                                                                              QQDX,RALA,RI
+                                                                              VA,SPLLG,TOL
+                                                                              A
+     Report generated by: 4449306, Mon Oct 12 16:16:07 EET 2026                                 All paper copies are for REFERENCE ONLY                                                                           Page 2
+=====PAGE 3=====
+
+
+
+
+
+
+
+
+
+
+                                      4774-9,LEG              1,OE-IXK,0068,SAW-CDG,PRA#6255132                                                ,VSL:305304637258
+
+
+
+     Pos    ULD            CD       Weight Dest CB    Service CD  Load CD     Pkg Dests   Remarks         CONS#        Hgt  Src  Route                            Screen Method             Security Seal
+
+       A1      BLK000344     NT       308 CDGH  10    IEB,IPE,TNT SLD,CSS     BFEA,CLUA,DE SAWAPR 3664    547312880210 ---  S
+                                                                              NA,GAMA,KCM
+                                                                              LG,PALMG,RAL
+                                                                              A,RIVA,TOLA,
+                                                                              WELPG,WLSNG
+                                                                              ,XHUA
+       A2      VOID
+       A3      VOID
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     Report generated by: 4449306, Mon Oct 12 16:16:07 EET 2026                                 All paper copies are for REFERENCE ONLY                                                                           Page 3
+

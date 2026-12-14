@@ -1,0 +1,122 @@
+=====PAGE 1=====
+
+ WBDG                       DANGEROUS  GOODS SYSTEM                    10/09/26(Z)
+ WB4WB                       AIRCRAFT  DG MANIFEST                     19:04:21(Z)
+
+ FEDEX EXPRESS GOC - (901)397-8040 (US)  / (901)397-8065 (NON-US)
+
+ FLT:       LEG DATE:    ORIG:   DEST:    EQUIP:        CONFIG:   ACFT:  VERSION:
+ 4774-09(1) 10/09/2026   SAW     CDG      737-800       11-POS    OE-IXK  1
+
+              CLASS  DESCRIPTION                             WT(KG)
+
+ ACCESSIBLE   3      FLAMMABLE LIQUID                       28.00000
+
+
+ --------------------------------------------------------------------------------
+
+ PREPARING RAMP AGENT:  OGUZHAN ORAL                            EMP NO:     6255132
+ I CERTIFY THAT ALL DGS LISTED ON THE  DG MANIFEST ARE LOADED IN APPROVED
+ POSITIONS ON THE AIRCRAFT AND THAT COMPARTMENT  LIMITATIONS HAVE BEEN OBSERVED
+ IN ACCORDANCE WITH FEDEX EXPRESS POLICY  AND GOVERNMENT REGULATIONS.
+ --------------------------------------------------------------------------------
+
+ AUTHORIZED AGENT: ___________________________________________EMP  NO: __________
+ I CERTIFY THAT THE ACCESSIBLE DANGEROUS  GOODS PACKAGES LOADED IN THE LOWER  CARGO
+ COMPARTMENT,HAVE NO EVIDENCE OF DAMAGED  OR LEAKING AND THE PACKAGES ARE PROPERLY
+ LOADED AND SECURED WITHIN THE BELLY CARGO  COMPARTMENT IN ACCORDANCE WITH
+ FEDEX EXPRESS POLICY AND GOVERNMENT REGULATIONS.
+ --------------------------------------------------------------------------------
+
+ CAPTAIN SIGNATURE: __________________________________________  EMP NO: __________
+ I HAVE REVIEWED THE INFORMATION LISTED  IN THE A/C DG MANIFEST. I WILL HAVE
+ ACCESS TO THE ENTIRE DG MANIFEST FOR  THIS FLIGHT.
+ --------------------------------------------------------------------------------
+
+ TECH / FUEL STOPS  -  ENTER LOCATION  ID AND INITIALS:  _____ _____ / _____  _____
+ INITIALS SIGNIFY NO DG SHIPMENTS WERE  REMOVED FROM THE AIRCRAFT.
+ --------------------------------------------------------------------------------
+ END OF AIRCRAFT SUMMARY
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=====PAGE 2=====
+
+ WBDG                       DANGEROUS  GOODS SYSTEM                    10/09/26(Z)
+ WB4WB                     AIRCRAFT DG  POSITION SUMMARY               19:04:21(Z)
+
+ FEDEX EXPRESS GOC - (901)397-8040 (US)  / (901)397-8065 (NON-US)
+
+ FLT:       LEG DATE:    ORIG:   DEST:    EQUIP:        CONFIG:   ACFT:  VERSION:
+ 4774-09(1) 10/09/2026   SAW     CDG      737-800       11-POS    OE-IXK  1
+
+  POS ASSET #   CLASS DESCRIPTION           SUB-HAZ                        WT/AMT
+
+  F3  BLK000347  3    FLAMMABLE LIQUID     |                            28.00000
+
+ END OF POSITION SUMMARY
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,65 @@
+=====PAGE 1=====
+
+
+
+
+    AIRASIA X LOADSHEET                 CHECKED          APPROVED      EDNO
+    ALL WEIGHTS IN KILOGRAMS            TORANOGLU                      1
+
+    FROM/TO    FLIGHT/DATE    VERSION   A/C REG A/C TYPE CREW  TIME GENERATED
+    LTFJ WMKK  D7605/27SEP/2026 F /12C /365Y 9M-XXK A330-343 3/8 1641LT
+
+                               WEIGHT              D I S T R I B U T I O N
+    LOAD IN COMPARTMENTS         3786              CP1/480               CP3/3300
+                                                             CP5/6
+    PASSENGER/CABIN BAG          23919                       307/8/1 TTL 316
+
+    DRY OPERATING WEIGHT        125398
+    TOTAL PAYLOAD                27705
+    ZERO FUEL WEIGHT ACTUAL     153103    MAX 173000                  ADJ
+    TAKE OFF FUEL                63182
+    TAKE OFF WEIGHT ACTUAL      216285    MAX 235000        L         ADJ
+
+    TRIP FUEL                    55736
+    LANDING WEIGHT ACTUAL       160549    MAX 187000                  ADJ
+
+           BALANCE AND SEATING CONDITIONS       LAST MINUTE CHANGE
+                      INDEX   %CGMAC     DEST  SPEC  CL/CPT        +- WEIGHT
+    DRY OPERATING     100     24.8
+    ZERO FUEL         106     27.5
+    TAKE OFF          106     26.8
+    LANDING           102     25.7
+    STAB TO 4.1 NOSE UP
+    TRIM TANK FUEL WEIGHT 2400
+
+    UNDERLOAD BEFORE LMC 18715                       LMC TOTAL
+    FUEL DENSITY 0.8
+
+    PIC INFORMATION/NOTES
+
+    TAXI FUEL    418   TAXI WGT 216703 MAX WGT  235900
+    CG LIMITS MACTOW FWD 18.2  AFT  36.7
+            MACZFW FWD 20      AFT  37.7
+
+    NO NOTOC
+
+    LOAD MESSAGE BEFORE LMC
+
+    PAX PER ZONE                                    A/5    B/48    C/142   D/120
+    WMKK .307/8/1 .T3786. CP1/480 CP2/0 CP3/3300 CP4/0 CP5/6
+
+    TRANSIT/0 .CARGO/0 .BAGGAGE/2706 .EIC/1080
+
+
+
+
+
+
+
+
+
+
+
+
+
+

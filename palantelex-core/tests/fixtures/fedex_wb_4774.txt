@@ -1,0 +1,260 @@
+=====PAGE 1=====
+
+ FLT:        LEG DATE:     DEP:     DEST:     EQUIP:      ACFT:
+ 4774-09     10/09/26      SAW      CDG       B737-800    OE-IXK
+
+ VOIDS: F1, F2, A2, A3
+
+ ================================ UNITS: KG  ================================
+
+                                  % MAC     MAX    | -- FUEL DISTRIBUTION --
+                                  -----   -------- | TANK     FUEL     BAL
+  CARGO TOTAL...........  21,977                   |  #       QTY      QTY
+  OBSERVERS ( 0 X 100)..       0                   | ------   ----   --------
+  BOW WEIGHT............  39,569   8.19            | LEFT       3,900       0
+  MEL FUEL..............       0                   | CNTR       4,200       0
+                         -------                   | RIGHT      3,900       0
+  ZERO FUEL WEIGHT......  61,546            62,731 |          -------
+  TAKEOFF FUEL..........  11,800                   | TOTAL     12,000
+                         -------                   |
+  TAKEOFF GROSS WEIGHT..  73,346            77,564 |
+  TAXI OUT FUEL.........     200                   |
+                         -------                   | **TOTAL INCLUDES TAXI **
+  RAMP GROSS WEIGHT.....  73,546            77,790 | **AND BAL/MEL FUEL   **
+                                                   |
+  TRIP FUEL.............   8,700                   |
+  LANDING GROSS WEIGHT..  64,646            66,360 |
+ ZFCG:  |_____________________________+_____________________________|
+       9.9                                                     26.5
+                                   +--------------+
+                     ZFCG / ZFW :  | 18.5 /  61.5 |
+                                   +--------------+
+ TOCG:  |_______________________+___________________________________|
+      12.7                                                     29.8
+                                   +--------------+
+                     TOCG / TOGW:  | 19.5 /  73.3 |
+                                   +--------------+
+ LCG:   |___________________________+_______________________________|
+      10.9                                                     27.4
+                                   +--------------+
+                       LCG / LGW:  | 18.7 /  64.6 |
+                                   +--------------+
+                    OPERATIONAL MTOGW: ________________
+
+ PREPARING RA: OGUZHAN ORAL            EMP NO: 00006255132    TAIL NO: OE-IXK
+
+ VERIFYING RA: _______________________ EMP NO: __________     TAIL NO: OE-IXK
+
+ FOR ACCEPTANCE: CAPTAIN : _______________ EMP NO: __________ TAIL NO: OE-IXK
+
+ TIME TO FLIGHT CREW :  Z:__:__
+
+ MANIFEST PRINTED: 10/09/26 19:04 Z  NO. 001         LAST UPDATE BY: 00006255132
+
+
+ CORRESPONDING TO CONFIGURATION NO.    DFLT
+
+
+
+
+
+
+
+
+
+
+=====PAGE 2=====
+
+        ***  FEDERAL EXPRESS WEIGHT AND BALANCE VERIFICATION MANIFEST  ***
+
+ PAGE 2 OF 4                                               TIME PRINTED: 19:04 Z
+
+ FLT: 4774-09              LEG DATE: 10/09/26              ORG: SAW    DEST: CDG
+ EQP: B737-800             TAIL: OE-IXK
+ POS    ULD     WEIGHT(KG)    POS    ULD     WEIGHT(KG)    POS    ULD     WEIGHT(KG)
+
+
+                              A   PAG28781FX  1,690
+
+
+                              B   SAA32054FX  1,350
+
+
+                              C   SAA34396FX    835
+
+                              D   AAA10582FX  1,980
+
+
+                              E   SAA36206FX  1,925
+
+
+                              F   SAA30207FX  1,825
+
+
+                              G   SAA36778FX  2,880
+
+
+                              H   SAA32363FX  1,810
+
+                              J   AAA10618FX  2,220
+
+
+                              K   SAA33243FX  1,745
+
+
+                              L   PAG27306FX  1,540
+
+
+                              M   AKE62957FX    580
+
+
+ MANIFEST PRINTED: 10/09/26 19:04 Z  NO. 001         LAST UPDATE BY: 00006255132
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=====PAGE 3=====
+
+        ***  FEDERAL EXPRESS WEIGHT AND BALANCE VERIFICATION MANIFEST  ***
+
+ PAGE 3 OF 4                                               TIME PRINTED: 19:04 Z
+
+ FLT: 4774-09              LEG DATE: 10/09/26              ORG: SAW    DEST: CDG
+ EQP: B737-800             TAIL: OE-IXK
+ POS    ULD     WEIGHT(KG)    POS    ULD     WEIGHT(KG)    POS    ULD     WEIGHT(KG)
+
+
+ F1  VOID            0
+
+
+ F2  VOID            0
+
+
+ F3  BULK          750
+
+ A1  BULK          844
+
+
+ A2  VOID            0
+
+
+ A3  VOID            0
+
+
+
+ MANIFEST PRINTED: 10/09/26 19:04 Z  NO. 001         LAST UPDATE BY: 00006255132
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=====PAGE 4=====
+
+        ***  FEDERAL EXPRESS WEIGHT AND BALANCE VERIFICATION MANIFEST  ***
+
+ PAGE 4 OF 4                                               TIME PRINTED: 19:04 Z
+
+ FLT: 4774-09              LEG DATE: 10/09/26              ORG: SAW    DEST: CDG
+ EQP: B737-800             TAIL: OE-IXK
+
+               ** PLANNED CREW AND JUMP SEATERS FOR THIS FLIGHT **
+
+ *NO CREW DATA*
+ CALL GOC PLEASE
+
+ PREPARING RA: OGUZHAN ORAL              EMP NO: 00006255132    TRNG EXP: N/A
+ ALL INFO AGREES & PROCEDURES FOLLOWED PER W&B MANUAL 3-22 & 3-30.
+
+ VERIFYING RA: ________________________ EMP NO: __________ TAIL NO: OE-IXK
+ SIGNATURE CONFIRMS VERIFICATION COMPLETED: ONLOAD CONTROL SHEET DATA & WEIGHT
+ AND BALANCE VERIFICATION MANIFEST MATCH; TAIL NUMBER IS CORRECT.
+ ASSISTING VERIFIER:  ________________________________________EMP NO:___________
+ SIGNATURE CONFIRMS LOAD CAPTAIN OR W&B QUALIFIED EMPLOYEE HAS VERBALLY
+ COMMUNICATED TO THE VERIFYING RAMP AGENT BY READING OUT LOUD THE FOLLOWING:
+ POSITIONS, ULD ASSET NUMBERS & WEIGHTS OFF OF THE FINAL ONLOAD CONTROL SHEET(S).
+
+ MANIFEST PRINTED: 10/09/26 19:04 Z  NO. 001         LAST UPDATE BY: 00006255132
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

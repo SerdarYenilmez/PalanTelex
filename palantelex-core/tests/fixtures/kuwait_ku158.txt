@@ -1,0 +1,130 @@
+=====PAGE 1=====
+
+
+
+
+
+            L O A D S H E E T     CHECKED      APPROVED      EDNO
+            ALL WEIGHTS IN KILOGRAMS SAW TEST                 02
+                     CAPTAINS NAME ................
+            FROM/TO FLIGHT  A/C REG VERSION   CREW    DATE   TIME
+            SAW KWI KU158/10 9K-APN 32J246Y   2/8     10OCT26 1450
+
+                                WEIGHT        DISTRIBUTION
+            LOAD IN COMPARTMENTS 8846    1/   0 2/    0 3/ 3671
+                                         4/ 4221 5/ 954 0/   0
+            PASSENGER/CABIN BAG 17510 231/ 5/ 1    TTL 237 CAB 0
+                                     PAX  32/204   SOC  0/ 0
+                                     BLKD 21
+            TOTAL TRAFFIC LOAD  26356
+            DRY OPERATING WEIGHT 134320
+            ZERO FUEL WEIGHT ACTUAL 160676 MAX 177000 ADJ
+            TAKE OFF FUEL       35300
+            TAKE OFF WEIGHT ACTUAL 195976 MAX 251000 ADJ
+            TRIP FUEL           15800
+            LANDING WEIGHT ACTUAL 180176 MAX 191000 L ADJ
+            BALANCE AND SEATING CONDITIONS . LAST MINUTE CHANGES
+                          DOI    71.2 .DEST SPEC  CL/CPT | - WEIGHT
+                          LIZFW 126.1 .
+            MACZFW 30.6              .
+            LITOW 153.9   MACTOW 34.5 .
+            LILAW 168.2   MACLAW 38.0 .
+            STAB:STANDARD       1.0 UP.
+            A32.B104.C100            .
+            SEATROW TRIM             .
+                                     .
+            UNDERLOAD BEFORE LMC 10824.        LMC TOTAL
+            LOADMESSAGE AND CAPTAINS INFORMATION BEFORE LMC
+            TAXI FUEL 400 TAXI WGT 196376 MAX 251900
+            -KWI.231/5/1.0.T8846.3/3671.4/4221.5/954
+            .PAX/32/204.PAD/0/1.WBL/5
+            SI KWI C    0 M     0 B  380/  7261 O   580 T     0
+            LIZFW LIMITS + 75.6/+ 159.9     NOW: + 126.1
+            LITOW LIMITS + 57.8/+ 170.8     NOW: + 153.9
+            BW 129033
+            BI 69.6
+            DOI 71.2
+            CREW CODE STANDARD
+            NOTOC: YES
+            SERVICE WEIGHT ADJUSTMENT WEIGHT/INDEX
+            DEDUCTIONS
+            NIL
+            ADD
+            KWI POTABLE WATER                    788   2.5
+            PANTRY CODE PART C
+            PAX WEIGHTS USED A75 C35 I10
+            SALEABLE CONFIGURATION 32J/246Y
+            WBL/1/51
+            FUEL DENSITY 0.79 KG/L
+            CENTRE    0
+            INNERS 26600
+            OUTERS 5500
+            TRIM   3600
+
+
+
+=====PAGE 2=====
+
+
+
+
+
+            AUTHORISED WEIGHTS USED FOR PASSENGERS CREW AND BAGGAGE
+
+            THIS AIRCRAFT HAS BEEN LOADED IN ACCORDANCE WITH THE LOADING
+            INSTRUCTIONS INCLUDING THE DEVIATIONS RECORDED.
+            THE LOAD HAS BEEN SECURED IN ACCORDANCE WITH COMPANY
+            REGULATIONS.
+
+            AUTHORIZED STAFF HOLD BAGGAGES/CARGO RAMP AREA.................
+            SIGN :
+            KWI   FRE     0   POS     0   BAG   7261   TRA     0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

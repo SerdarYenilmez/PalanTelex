@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PalanTelex — The Eye of Flight Ops</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="flex flex-col h-screen overflow-hidden text-sm">
+
+  <!-- TOP HEADER / NAV BAR -->
+  <header class="bg-slate-900 border-b border-slate-800 px-4 py-2.5 flex items-center justify-between shrink-0 shadow-md">
+    <div class="flex items-center space-x-3">
+      <div class="w-8 h-8 rounded bg-blue-600 flex items-center justify-center text-white font-bold shadow ring-1 ring-blue-400/30">
+        <i class="fa-solid fa-eye text-sky-200 text-base"></i>
+      </div>
+      <div>
+        <h1 class="text-base font-bold text-white tracking-wide flex items-center gap-2">
+          PalanTelex
+          <span class="text-xs px-2 py-0.5 rounded bg-blue-900 text-blue-300 font-mono border border-blue-700">v1.0 OPS</span>
+        </h1>
+        <p class="text-xs text-slate-400 italic tracking-wide">The Eye of Flight Ops</p>
+        <p class="text-[10px] text-sky-400/90 font-medium tracking-wide">powered by Serdar Yenilmez</p>
+      </div>
+    </div>
+
+    <!-- ACTION BUTTONS -->
+    <div class="flex items-center space-x-2">
+      <!-- Quick Sample Loader Dropdown -->
+      <div class="relative inline-block text-left" id="sample-dropdown-wrapper">
+        <button id="btn-samples" class="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition">
+          <i class="fa-solid fa-file-invoice text-sky-400"></i>
+          <span>Sample Documents</span>
+          <i class="fa-solid fa-chevron-down text-slate-400 text-2xs"></i>
+        </button>
+        <div id="sample-dropdown-menu" class="hidden absolute right-0 mt-1 w-72 rounded-md shadow-xl bg-slate-800 border border-slate-700 z-50 py-1 divide-y divide-slate-700">
+          <button onclick="loadSample('sample_bundle_d7605')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between border-b border-slate-700/60">
+            <div>
+              <div class="font-bold text-emerald-400 flex items-center gap-1.5">
+                <i class="fa-solid fa-layer-group text-emerald-400"></i>
+                <span>Flight D7605 Full Bundle (3 Docs)</span>
+              </div>
+              <div class="text-slate-400 text-2xs">Loadsheet + Break-Up Form + LIR</div>
+            </div>
+            <i class="fa-solid fa-arrow-right text-slate-500"></i>
+          </button>
+          <button onclick="loadSample('airasia_breakup_form_d7605')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
+            <div>
+              <div class="font-bold text-pink-400 flex items-center gap-1.5">
+                <i class="fa-solid fa-pen-fancy text-pink-400"></i>
+                <span>AirAsia X — Break-Up Form (Handwritten)</span>
+              </div>
+              <div class="text-slate-400 text-2xs">338+1 Pax • C:11, Y:327 • 201 pcs / 3355 kg</div>
+            </div>
+            <i class="fa-solid fa-arrow-right text-slate-500"></i>
+          </button>
+          <button onclick="loadSample('airasia_lir_filled_d7605')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
+            <div>
+              <div class="font-bold text-indigo-400 flex items-center gap-1.5">
+                <i class="fa-solid fa-boxes-stacked text-indigo-400"></i>
+                <span>AirAsia X — A330 LIR (Handwritten)</span>
+              </div>
+              <div class="text-slate-400 text-2xs">8 Lower Deck Positions • Auto Gross Weights</div>
+            </div>
+            <i class="fa-solid fa-arrow-right text-slate-500"></i>
+          </button>
+          <button onclick="loadSample('airasia_x_d7605')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
+            <div>
+              <div class="font-bold text-sky-400">AirAsia X — D7605 Loadsheet</div>
+              <div class="text-slate-400 text-2xs">LTFJ-WMKK • A330-343 • 316 Pax</div>
+            </div>
+            <i class="fa-solid fa-arrow-right text-slate-500"></i>
+          </button>
+          <button onclick="loadSample('flynas_556')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
+            <div>
+              <div class="font-bold text-amber-400">Flynas — XY556</div>
+              <div class="text-slate-400 text-2xs">LTFJ-OEJN • A320 • 177 Pax</div>
+            </div>
+            <i class="fa-solid fa-arrow-right text-slate-500"></i>
+          </button>
+          <button onclick="loadSample('kuwait_airways_ku158')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
+            <div>
+              <div class="font-bold text-blue-400">Kuwait Airways — KU158</div>
+              <div class="text-slate-400 text-2xs">SAW-KWI • 32J246Y • 236 Pax • 8846kg Payload</div>
+            </div>
+            <i class="fa-solid fa-arrow-right text-slate-500"></i>
+          </button>
+          <button onclick="loadSample('fly_baghdad_fyc486')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
+            <div>
+              <div class="font-bold text-purple-400">Fly Baghdad — FYC486</div>
+              <div class="text-slate-400 text-2xs">Scanned Image PDF • Local Windows OCR</div>
+            </div>
+            <i class="fa-solid fa-arrow-right text-slate-500"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Paste Text / ACARS button -->
+      <button id="btn-paste-modal" class="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition">
+        <i class="fa-solid fa-paste text-emerald-400"></i>
+        <span>Paste Text / ACARS</span>
+      </button>
+
+      <!-- Upload Operations Documents (Multi-file) -->
+      <label class="px-3 py-1.5 rounded bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold flex items-center gap-1.5 cursor-pointer transition shadow">
+        <i class="fa-solid fa-cloud-arrow-up"></i>
+        <span>Upload Documents</span>
+        <input type="file" id="file-upload" class="hidden" multiple accept=".pdf,.png,.jpg,.jpeg,.tiff,.webp,.bmp,.xlsx,.xls,.csv,.docx,.txt">
+      </label>
+
+      <!-- Generate All Messages -->
+      <button id="btn-generate-all" class="px-3.5 py-1.5 rounded bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1.5 transition shadow">
+        <i class="fa-solid fa-bolt"></i>
+        <span>Generate Messages</span>
+      </button>
+
+      <!-- Save Flight -->
+      <button id="btn-save-flight" class="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition" title="Ctrl+S">
+        <i class="fa-solid fa-floppy-disk text-blue-400"></i>
+        <span>Save</span>
+      </button>
+
+      <!-- Export All Messages -->
+      <button id="btn-export-txt" class="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition" title="Export as single text file">
+        <i class="fa-solid fa-file-export text-purple-400"></i>
+        <span>Export</span>
+      </button>
+
+      <!-- New Flight Reset -->
+      <button id="btn-new-flight" class="px-2.5 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-red-400 border border-slate-700 text-xs transition" title="New Flight (Reset)">
+        <i class="fa-solid fa-rotate-right"></i>
+      </button>
+
+      <!-- Theme Toggle -->
+      <button id="btn-theme-toggle" class="px-2.5 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-amber-400 border border-slate-700 text-xs transition" title="Toggle Theme">
+        <i class="fa-solid fa-moon" id="theme-icon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE: 2-COLUMN SPLIT -->
+  <main class="flex-1 flex overflow-hidden">
+
+    <!-- LEFT COLUMN: MASTER FLIGHT DATA -->
+    <div class="w-1/2 flex flex-col border-r border-slate-800 bg-slate-900/60 overflow-hidden">
+      <!-- Subheader with flight tag and validation summary pill -->
+      <div class="bg-slate-900 px-4 py-2 border-b border-slate-800 flex items-center justify-between shrink-0">
+        <div class="flex items-center space-x-2">
+          <span class="text-xs font-bold text-slate-300 uppercase tracking-wider">Master Flight Data</span>
+          <span id="active-flight-badge" class="px-2 py-0.5 rounded bg-blue-900/60 text-blue-300 font-mono text-xs border border-blue-700/50">D7605 / 27SEP</span>
+        </div>
+        <div class="flex items-center space-x-2" id="validation-pills-bar">
+          <span id="pill-errors" class="hidden px-2 py-0.5 rounded text-xs font-bold badge-err cursor-pointer"><i class="fa-solid fa-circle-exclamation mr-1"></i><span id="cnt-errors">0</span> Errors</span>
+          <span id="pill-warnings" class="hidden px-2 py-0.5 rounded text-xs font-bold badge-warn cursor-pointer"><i class="fa-solid fa-triangle-exclamation mr-1"></i><span id="cnt-warnings">0</span> Warnings</span>
+          <span id="pill-ok" class="px-2 py-0.5 rounded text-xs font-bold badge-ok"><i class="fa-solid fa-circle-check mr-1"></i>Valid</span>
+        </div>
+      </div>
+
+      <!-- Scrollable Form Container -->
+      <div class="flex-1 overflow-y-auto p-4 space-y-4">
+
+        <!-- UPLOADED DOCUMENTS / FILE HISTORY PANEL -->
+        <div id="uploaded-files-panel" class="bg-slate-800/90 rounded-lg p-3 border border-slate-700/80 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <div class="flex items-center gap-2">
+              <h2 class="section-title flex items-center gap-1.5 text-blue-400">
+                <i class="fa-solid fa-folder-open"></i> Uploaded Documents & History
+              </h2>
+              <span id="uploaded-files-count" class="px-1.5 py-0.2 rounded bg-slate-700 text-slate-300 font-mono text-2xs">0 docs</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button id="btn-clear-files-history" class="text-2xs text-slate-400 hover:text-red-400 px-2 py-0.5 rounded border border-slate-700 hover:border-red-500/50 transition" title="Clear all document history">
+                <i class="fa-solid fa-trash-can mr-1"></i>Clear
+              </button>
+              <button id="btn-toggle-files-panel" class="text-2xs text-slate-400 hover:text-slate-200 px-1.5 py-0.5 rounded border border-slate-700 transition" title="Toggle Panel">
+                <i class="fa-solid fa-chevron-up" id="icon-toggle-files"></i>
+              </button>
+            </div>
+          </div>
+
+          <div id="files-panel-content">
+            <!-- Mini Dropzone -->
+            <div id="mini-dropzone" class="border-2 border-dashed border-slate-700 hover:border-blue-500/80 rounded-md p-2 text-center transition cursor-pointer bg-slate-900/50 hover:bg-slate-800/60 mb-2">
+              <div class="flex items-center justify-center gap-2 text-xs text-slate-300">
+                <i class="fa-solid fa-cloud-arrow-up text-blue-400"></i>
+                <span class="font-medium">Drop Loadsheet, Loading Plan, or Trip Info here</span>
+                <span class="text-slate-500 text-2xs">(PDF, PNG, JPG, XLSX, CSV, DOCX)</span>
+              </div>
+            </div>
+
+            <!-- Document List Container -->
+            <div id="uploaded-files-list" class="space-y-1.5 max-h-48 overflow-y-auto pr-1">
+              <div id="uploaded-files-empty" class="text-center py-2 text-slate-500 text-2xs">
+                No documents uploaded yet. Upload documents or pick a sample to view history.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CROSS-CHECK RECONCILIATION & SAFETY BANNER -->
+        <div id="cross-check-banner" class="hidden rounded-lg p-3 border shadow-md transition-all bg-amber-950/40 border-amber-600/60 text-amber-200">
+          <div class="flex items-center justify-between mb-2">
+            <div class="flex items-center gap-2">
+              <span id="cross-check-icon-badge" class="w-6 h-6 rounded-full flex items-center justify-center text-xs bg-amber-600/30 text-amber-300 border border-amber-500/40">
+                <i class="fa-solid fa-scale-unbalanced" id="cross-check-main-icon"></i>
+              </span>
+              <div>
+                <h3 class="text-xs font-bold flex items-center gap-1.5 text-amber-200" id="cross-check-title">
+                  Cross-Document Reconciliation & Safety Verification
+                </h3>
+                <p class="text-2xs text-slate-400" id="cross-check-subtitle">
+                  Comparing Loadsheet, Break-Up Form, and LIR figures
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span id="cross-check-summary-badge" class="px-2 py-0.5 rounded text-2xs font-bold font-mono bg-amber-900/60 text-amber-300 border border-amber-700/60">
+                0 Checks
+              </span>
+              <button id="btn-dismiss-cross-check" class="text-2xs text-slate-400 hover:text-slate-200 px-1.5 py-0.5 rounded border border-slate-700 hover:border-slate-600 transition" title="Dismiss Banner">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+          </div>
+          <!-- Itemized Discrepancy / Reconciliation Cards -->
+          <div id="cross-check-items-list" class="space-y-1.5">
+            <!-- Dynamically populated via app.js -->
+          </div>
+        </div>
+
+        <!-- SECTION A: FLIGHT INFORMATION -->
+        <div class="bg-slate-800/80 rounded-lg p-3 border border-slate-700/70 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <h2 class="section-title flex items-center gap-1.5 text-sky-400">
+              <i class="fa-solid fa-plane"></i> A. Flight Information
+            </h2>
+            <span class="text-2xs text-slate-400">Single source of truth for MVT, LDM, CPM, UCM</span>
+          </div>
+          <div class="grid grid-cols-4 gap-2.5">
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Flight Number</label>
+              <input type="text" id="f-flight-number" class="ops-input w-full px-2.5 py-1 rounded text-xs font-mono uppercase" placeholder="D7605">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Date (Formatted)</label>
+              <input type="text" id="f-day-month" class="ops-input w-full px-2.5 py-1 rounded text-xs font-mono uppercase" placeholder="15 or 15DEC">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Aircraft Reg</label>
+              <input type="text" id="f-aircraft-reg" class="ops-input w-full px-2.5 py-1 rounded text-xs font-mono uppercase" placeholder="9M-XXU">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Aircraft Type</label>
+              <input type="text" id="f-aircraft-type" class="ops-input w-full px-2.5 py-1 rounded text-xs font-mono uppercase" placeholder="A330-343">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Departure (ICAO / IATA)</label>
+              <div class="flex space-x-1">
+                <input type="text" id="f-dep-icao" class="ops-input w-1/2 px-2 py-1 rounded text-xs font-mono uppercase" placeholder="LTFJ">
+                <input type="text" id="f-dep-iata" class="ops-input w-1/2 px-2 py-1 rounded text-xs font-mono uppercase" placeholder="SAW">
+              </div>
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Arrival (ICAO / IATA)</label>
+              <div class="flex space-x-1">
+                <input type="text" id="f-arr-icao" class="ops-input w-1/2 px-2 py-1 rounded text-xs font-mono uppercase" placeholder="WMKK">
+                <input type="text" id="f-arr-iata" class="ops-input w-1/2 px-2 py-1 rounded text-xs font-mono uppercase" placeholder="KUL">
+              </div>
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Cabin Config</label>
+              <input type="text" id="f-cabin-version" class="ops-input w-full px-2.5 py-1 rounded text-xs font-mono uppercase" placeholder="C12Y365">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Crew (Cockpit / Cabin)</label>
+              <div class="flex space-x-1">
+                <input type="number" id="f-crew-cockpit" class="ops-input w-1/2 px-2 py-1 rounded text-xs font-mono" placeholder="3">
+                <input type="number" id="f-crew-cabin" class="ops-input w-1/2 px-2 py-1 rounded text-xs font-mono" placeholder="8">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION B: MOVEMENT & TIME DETAILS (MVT) -->
+        <div class="bg-slate-800/80 rounded-lg p-3 border border-slate-700/70 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <h2 class="section-title flex items-center gap-1.5 text-indigo-400">
+              <i class="fa-solid fa-clock"></i> B. Movement & Time Details (MVT)
+            </h2>
+            <label class="flex items-center space-x-1 text-2xs text-slate-300 cursor-pointer">
+              <input type="checkbox" id="f-has-delay" class="rounded bg-slate-900 border-slate-700 text-blue-600">
+              <span>Delay Exists (DL)</span>
+            </label>
+          </div>
+          <div class="grid grid-cols-4 gap-2.5">
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">AD Off-Block (HHMM)</label>
+              <input type="text" id="f-off-block" class="ops-input w-full px-2.5 py-1 rounded text-xs font-mono" placeholder="1436" maxlength="4">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">AD Airborne (HHMM)</label>
+              <input type="text" id="f-airborne" class="ops-input w-full px-2.5 py-1 rounded text-xs font-mono" placeholder="1458" maxlength="4">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">EA Estimated Arrival (HHMM)</label>
+              <input type="text" id="f-est-arrival" class="ops-input w-full px-2.5 py-1 rounded text-xs font-mono" placeholder="0100" maxlength="4">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">EOB Value</label>
+              <input type="text" id="f-eob-val" class="ops-input w-full px-2.5 py-1 rounded text-xs font-mono" placeholder="0 or 0 EOB 0B">
+            </div>
+          </div>
+          <!-- Delay Sub-Row -->
+          <div id="delay-fields-row" class="grid grid-cols-4 gap-2.5 mt-2.5 pt-2 border-t border-slate-700/50">
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Delay Code 1</label>
+              <input type="text" id="f-delay-code-1" class="ops-input w-full px-2 py-1 rounded text-xs font-mono uppercase" placeholder="93">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Delay Code 2</label>
+              <input type="text" id="f-delay-code-2" class="ops-input w-full px-2 py-1 rounded text-xs font-mono uppercase" placeholder="81">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Duration 1 (HHMM)</label>
+              <input type="text" id="f-delay-time-1" class="ops-input w-full px-2 py-1 rounded text-xs font-mono" placeholder="0010">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Duration 2 (HHMM)</label>
+              <input type="text" id="f-delay-time-2" class="ops-input w-full px-2 py-1 rounded text-xs font-mono" placeholder="0006">
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION C: PASSENGER INFORMATION -->
+        <div class="bg-slate-800/80 rounded-lg p-3 border border-slate-700/70 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <h2 class="section-title flex items-center gap-1.5 text-emerald-400">
+              <i class="fa-solid fa-users"></i> C. Passenger Information
+            </h2>
+            <span class="text-2xs text-slate-400">Total = Adults + Children (Infants separate)</span>
+          </div>
+          <div class="grid grid-cols-6 gap-2">
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Total Pax</label>
+              <input type="number" id="f-total-pax" class="ops-input w-full px-2 py-1 rounded text-xs font-mono font-bold text-emerald-400" placeholder="328">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Adults (A)</label>
+              <input type="number" id="f-adult-pax" class="ops-input w-full px-2 py-1 rounded text-xs font-mono" placeholder="311">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Children (C)</label>
+              <input type="number" id="f-child-pax" class="ops-input w-full px-2 py-1 rounded text-xs font-mono" placeholder="17">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Infants (INF)</label>
+              <input type="number" id="f-infant-pax" class="ops-input w-full px-2 py-1 rounded text-xs font-mono text-amber-300" placeholder="1">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Business (C)</label>
+              <input type="number" id="f-bus-pax" class="ops-input w-full px-2 py-1 rounded text-xs font-mono" placeholder="3">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Economy (Y)</label>
+              <input type="number" id="f-econ-pax" class="ops-input w-full px-2 py-1 rounded text-xs font-mono" placeholder="325">
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION D & E: COMPARTMENTS & PAYLOAD DISTRIBUTION -->
+        <div class="bg-slate-800/80 rounded-lg p-3 border border-slate-700/70 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <h2 class="section-title flex items-center gap-1.5 text-amber-400">
+              <i class="fa-solid fa-boxes-stacked"></i> D & E. Compartments (1-5) & Payload Distribution
+            </h2>
+            <div class="text-2xs font-mono text-slate-300 bg-slate-900 px-2 py-0.5 rounded border border-slate-700">
+              Total Payload (T): <span id="comp-sum-display" class="font-bold text-amber-400">0</span> kg
+            </div>
+          </div>
+          <!-- 5 Compartments ONLY -->
+          <div class="grid grid-cols-5 gap-2 mb-3">
+            <div class="bg-slate-900/80 p-2 rounded border border-slate-700">
+              <label class="block text-2xs font-bold text-slate-300 mb-1 text-center">Compartment 1</label>
+              <input type="number" id="f-cp1" class="ops-input w-full px-2 py-1 rounded text-xs font-mono text-center" placeholder="480">
+            </div>
+            <div class="bg-slate-900/80 p-2 rounded border border-slate-700">
+              <label class="block text-2xs font-bold text-slate-300 mb-1 text-center">Compartment 2</label>
+              <input type="number" id="f-cp2" class="ops-input w-full px-2 py-1 rounded text-xs font-mono text-center" placeholder="0">
+            </div>
+            <div class="bg-slate-900/80 p-2 rounded border border-slate-700">
+              <label class="block text-2xs font-bold text-slate-300 mb-1 text-center">Compartment 3</label>
+              <input type="number" id="f-cp3" class="ops-input w-full px-2 py-1 rounded text-xs font-mono text-center" placeholder="0">
+            </div>
+            <div class="bg-slate-900/80 p-2 rounded border border-slate-700">
+              <label class="block text-2xs font-bold text-slate-300 mb-1 text-center">Compartment 4</label>
+              <input type="number" id="f-cp4" class="ops-input w-full px-2 py-1 rounded text-xs font-mono text-center" placeholder="2677">
+            </div>
+            <div class="bg-slate-900/80 p-2 rounded border border-slate-700">
+              <label class="block text-2xs font-bold text-slate-300 mb-1 text-center">Compartment 5</label>
+              <input type="number" id="f-cp5" class="ops-input w-full px-2 py-1 rounded text-xs font-mono text-center" placeholder="26">
+            </div>
+          </div>
+
+          <!-- Payload Components Breakdown -->
+          <div class="grid grid-cols-5 gap-2 pt-2 border-t border-slate-700/50">
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Baggage (Pcs / Kg)</label>
+              <div class="flex space-x-1">
+                <input type="number" id="f-bag-pcs" class="ops-input w-1/2 px-1.5 py-1 rounded text-xs font-mono" placeholder="143">
+                <input type="number" id="f-bag-wt" class="ops-input w-1/2 px-1.5 py-1 rounded text-xs font-mono" placeholder="2271">
+              </div>
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Crew Baggage (Pcs / Kg)</label>
+              <div class="flex space-x-1">
+                <input type="number" id="f-crew-bag-pcs" class="ops-input w-1/2 px-1.5 py-1 rounded text-xs font-mono" placeholder="7">
+                <input type="number" id="f-crew-bag-wt" class="ops-input w-1/2 px-1.5 py-1 rounded text-xs font-mono" placeholder="107">
+              </div>
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Cargo (Kg)</label>
+              <input type="number" id="f-cargo-wt" class="ops-input w-full px-2 py-1 rounded text-xs font-mono" placeholder="0">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Mail (Kg)</label>
+              <input type="number" id="f-mail-wt" class="ops-input w-full px-2 py-1 rounded text-xs font-mono" placeholder="0">
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">EIC / Equipment (Kg)</label>
+              <input type="number" id="f-eic-wt" class="ops-input w-full px-2 py-1 rounded text-xs font-mono" placeholder="805">
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION F: CPM ULD & AKE MANIFEST -->
+        <div class="bg-slate-800/80 rounded-lg p-3 border border-slate-700/70 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h2 class="section-title flex items-center gap-1.5 text-purple-400">
+                <i class="fa-solid fa-truck-ramp-box"></i> F. CPM ULD & AKE Manifest & Calculation
+              </h2>
+              <div class="text-2xs text-slate-400 mt-0.5">
+                Formula: AKE Weight = (Avg Bag Weight × Pieces) + <span id="ake-tare-display" class="text-sky-300 font-mono">65</span> kg Tare
+              </div>
+            </div>
+            <div class="flex items-center space-x-2">
+              <div class="flex items-center gap-1 bg-slate-900/90 border border-slate-700 rounded px-2 py-0.5" title="Editable AKE Tare Weight (Default: 65 kg)">
+                <label for="f-ake-tare-weight" class="text-2xs text-slate-400 font-medium whitespace-nowrap">Tare (Kg):</label>
+                <input type="number" id="f-ake-tare-weight" min="0" max="300" step="1" value="65"
+                       class="ops-input w-14 px-1.5 py-0.5 text-xs font-mono font-bold text-amber-300 bg-slate-800 border border-slate-600 rounded text-center focus:ring-1 focus:ring-amber-400">
+              </div>
+              <span id="avg-bag-badge" class="px-2 py-0.5 rounded bg-slate-900 border border-slate-700 text-2xs font-mono text-emerald-300">Avg: -- kg/pc</span>
+              <button onclick="addUldRow()" class="px-2 py-1 rounded bg-slate-700 hover:bg-slate-600 text-2xs text-slate-200 font-semibold flex items-center gap-1">
+                <i class="fa-solid fa-plus"></i> Add Position
+              </button>
+            </div>
+          </div>
+
+          <!-- ULD Table -->
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-2xs border-collapse">
+              <thead>
+                <tr class="bg-slate-900/80 text-slate-400 border-b border-slate-700">
+                  <th class="py-1 px-2">Position</th>
+                  <th class="py-1 px-2">Type</th>
+                  <th class="py-1 px-2">ULD Number</th>
+                  <th class="py-1 px-2">Dest</th>
+                  <th class="py-1 px-2">Bag Pieces</th>
+                  <th class="py-1 px-2">Weight (Kg)</th>
+                  <th class="py-1 px-2">Code</th>
+                  <th class="py-1 px-2">Remarks</th>
+                  <th class="py-1 px-1"></th>
+                </tr>
+              </thead>
+              <tbody id="uld-table-body" class="divide-y divide-slate-700/50 font-mono">
+                <!-- Dynamically generated rows -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: OPERATIONAL MESSAGES & TABS -->
+    <div class="w-1/2 flex flex-col bg-slate-950 overflow-hidden">
+
+      <!-- Navigation Tabs -->
+      <div class="bg-slate-900 border-b border-slate-800 flex items-center justify-between px-3 shrink-0">
+        <div class="flex space-x-1">
+          <button class="tab-btn active flex items-center gap-1.5" onclick="switchTab('tab-mvt-ldm')">
+            <i class="fa-solid fa-paper-plane text-xs"></i>
+            <span>Tab 1: MVT + LDM</span>
+          </button>
+          <button class="tab-btn flex items-center gap-1.5" onclick="switchTab('tab-cpm-ucm')">
+            <i class="fa-solid fa-cubes text-xs"></i>
+            <span>Tab 2: CPM + UCM</span>
+          </button>
+          <button class="tab-btn flex items-center gap-1.5" onclick="switchTab('tab-validation')">
+            <i class="fa-solid fa-shield-halved text-xs"></i>
+            <span>Validation & Rules</span>
+          </button>
+          <button class="tab-btn flex items-center gap-1.5" onclick="switchTab('tab-history')">
+            <i class="fa-solid fa-clock-rotate-left text-xs"></i>
+            <span>Flight History</span>
+          </button>
+          <button class="tab-btn flex items-center gap-1.5" onclick="switchTab('tab-settings')">
+            <i class="fa-solid fa-sliders text-xs"></i>
+            <span>Settings</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tab Content Area -->
+      <div class="flex-1 overflow-hidden p-3 relative">
+
+        <!-- TAB 1: MVT + LDM -->
+        <div id="tab-mvt-ldm" class="tab-pane flex flex-col h-full space-y-3">
+          <!-- MVT Panel -->
+          <div class="flex-1 flex flex-col bg-slate-900 rounded-lg border border-slate-800 overflow-hidden shadow">
+            <div class="bg-slate-800/80 px-3 py-1.5 border-b border-slate-700 flex items-center justify-between shrink-0">
+              <div class="flex items-center space-x-2">
+                <span class="font-bold text-xs text-sky-400 tracking-wide font-mono">MVT (MOVEMENT MESSAGE)</span>
+                <span id="mvt-status-pill" class="text-2xs px-1.5 py-0.5 rounded badge-ok font-semibold">Ready</span>
+              </div>
+              <div class="flex items-center space-x-1.5">
+                <button onclick="copyMessage('msg-mvt', 'MVT')" class="px-2.5 py-1 rounded bg-blue-600/30 hover:bg-blue-600 text-blue-300 hover:text-white text-xs font-semibold flex items-center gap-1 transition">
+                  <i class="fa-solid fa-copy"></i> Copy
+                </button>
+              </div>
+            </div>
+            <textarea id="msg-mvt" class="msg-box flex-1 w-full p-3 ops-input border-0 focus:ring-0"></textarea>
+          </div>
+
+          <!-- LDM Panel -->
+          <div class="flex-1 flex flex-col bg-slate-900 rounded-lg border border-slate-800 overflow-hidden shadow">
+            <div class="bg-slate-800/80 px-3 py-1.5 border-b border-slate-700 flex items-center justify-between shrink-0">
+              <div class="flex items-center space-x-2">
+                <span class="font-bold text-xs text-amber-400 tracking-wide font-mono">LDM (LOAD DISTRIBUTION MESSAGE)</span>
+                <span id="ldm-status-pill" class="text-2xs px-1.5 py-0.5 rounded badge-ok font-semibold">Ready</span>
+              </div>
+              <div class="flex items-center space-x-1.5">
+                <button onclick="copyMessage('msg-ldm', 'LDM')" class="px-2.5 py-1 rounded bg-blue-600/30 hover:bg-blue-600 text-blue-300 hover:text-white text-xs font-semibold flex items-center gap-1 transition">
+                  <i class="fa-solid fa-copy"></i> Copy
+                </button>
+              </div>
+            </div>
+            <textarea id="msg-ldm" class="msg-box flex-1 w-full p-3 ops-input border-0 focus:ring-0"></textarea>
+          </div>
+        </div>
+
+        <!-- TAB 2: CPM + UCM -->
+        <div id="tab-cpm-ucm" class="tab-pane hidden flex flex-col h-full space-y-3">
+          <!-- CPM Panel -->
+          <div class="flex-1 flex flex-col bg-slate-900 rounded-lg border border-slate-800 overflow-hidden shadow">
+            <div class="bg-slate-800/80 px-3 py-1.5 border-b border-slate-700 flex items-center justify-between shrink-0">
+              <div class="flex items-center space-x-2">
+                <span class="font-bold text-xs text-purple-400 tracking-wide font-mono">CPM (CONTAINER / PALLET DISTRIBUTION)</span>
+                <span id="cpm-status-pill" class="text-2xs px-1.5 py-0.5 rounded badge-ok font-semibold">Ready</span>
+              </div>
+              <div class="flex items-center space-x-1.5">
+                <button onclick="copyMessage('msg-cpm', 'CPM')" class="px-2.5 py-1 rounded bg-blue-600/30 hover:bg-blue-600 text-blue-300 hover:text-white text-xs font-semibold flex items-center gap-1 transition">
+                  <i class="fa-solid fa-copy"></i> Copy
+                </button>
+              </div>
+            </div>
+            <textarea id="msg-cpm" class="msg-box flex-1 w-full p-3 ops-input border-0 focus:ring-0"></textarea>
+          </div>
+
+          <!-- UCM Panel -->
+          <div class="flex-1 flex flex-col bg-slate-900 rounded-lg border border-slate-800 overflow-hidden shadow">
+            <div class="bg-slate-800/80 px-3 py-1.5 border-b border-slate-700 flex items-center justify-between shrink-0">
+              <div class="flex items-center space-x-2">
+                <span class="font-bold text-xs text-emerald-400 tracking-wide font-mono">UCM (ULD CONTROL MESSAGE)</span>
+                <span id="ucm-status-pill" class="text-2xs px-1.5 py-0.5 rounded badge-ok font-semibold">Ready</span>
+              </div>
+              <div class="flex items-center space-x-1.5">
+                <button onclick="copyMessage('msg-ucm', 'UCM')" class="px-2.5 py-1 rounded bg-blue-600/30 hover:bg-blue-600 text-blue-300 hover:text-white text-xs font-semibold flex items-center gap-1 transition">
+                  <i class="fa-solid fa-copy"></i> Copy
+                </button>
+              </div>
+            </div>
+            <textarea id="msg-ucm" class="msg-box flex-1 w-full p-3 ops-input border-0 focus:ring-0"></textarea>
+          </div>
+        </div>
+
+        <!-- TAB 3: VALIDATION & RULES -->
+        <div id="tab-validation" class="tab-pane hidden flex flex-col h-full bg-slate-900 rounded-lg border border-slate-800 p-4 overflow-y-auto">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-300">Operational Validation & Safety Checks</h3>
+            <button onclick="triggerGenerate()" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-2xs text-sky-400 font-semibold border border-slate-700">
+              <i class="fa-solid fa-rotate mr-1"></i> Re-validate
+            </button>
+          </div>
+          <div id="validation-list" class="space-y-2">
+            <!-- Dynamic validation rules -->
+          </div>
+        </div>
+
+        <!-- TAB 4: FLIGHT HISTORY -->
+        <div id="tab-history" class="tab-pane hidden flex flex-col h-full bg-slate-900 rounded-lg border border-slate-800 p-4 overflow-y-auto">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-300">Local SQLite Flight Records</h3>
+            <button onclick="loadHistoryList()" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-2xs text-sky-400 font-semibold border border-slate-700">
+              <i class="fa-solid fa-arrows-rotate mr-1"></i> Refresh List
+            </button>
+          </div>
+          <div id="history-table-container" class="space-y-2">
+            <!-- Dynamic history list -->
+          </div>
+        </div>
+
+        <!-- TAB 5: SETTINGS -->
+        <div id="tab-settings" class="tab-pane hidden flex flex-col h-full bg-slate-900 rounded-lg border border-slate-800 p-4 overflow-y-auto">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-300 mb-3">System & Template Settings</h3>
+          <div class="max-w-md space-y-4">
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">AKE Container Tare Weight (Kg)</label>
+              <input type="number" id="setting-ake-tare" class="ops-input w-full px-3 py-1.5 rounded text-xs font-mono" value="65">
+              <span class="text-2xs text-slate-500">Fixed tare weight used in CPM formula (default: 65 kg).</span>
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Default Airline Profile</label>
+              <select id="setting-airline-profile" class="ops-input w-full px-3 py-1.5 rounded text-xs font-mono">
+                <option value="AIRASIA">AirAsia X (D7 / XAX)</option>
+                <option value="FLYNAS">Flynas (XY / KNE)</option>
+                <option value="FLYBAGHDAD">Fly Baghdad / Cham Wings (FYC)</option>
+                <option value="KUWAIT">Kuwait Airways (KU / KAC)</option>
+                <option value="DEFAULT">Standard IATA Profile</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-2xs text-slate-400 mb-1">Optional OCR / AI Vision API Key</label>
+              <input type="password" id="setting-ai-key" class="ops-input w-full px-3 py-1.5 rounded text-xs font-mono" placeholder="AI Studio / Gemini API Key (Optional)">
+              <span class="text-2xs text-slate-500">Only needed for low-resolution paper scans. Digital PDFs work 100% offline without any keys.</span>
+            </div>
+            <button onclick="saveSettingsForm()" class="px-4 py-2 rounded bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs shadow">
+              Save Settings
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- DRAG & DROP FULL SCREEN OVERLAY -->
+  <div id="drag-drop-overlay" class="hidden fixed inset-0 bg-blue-950/85 backdrop-blur-sm z-50 flex flex-col items-center justify-center border-4 border-dashed border-sky-400 p-8 text-center pointer-events-none">
+    <i class="fa-solid fa-cloud-arrow-up text-6xl text-sky-400 animate-bounce mb-4"></i>
+    <h2 class="text-2xl font-bold text-white mb-2">Drop Operational Documents to Auto-Merge</h2>
+    <p class="text-sm text-slate-300 max-w-md">Drop Loadsheets, Loading Plans, Trip Info files, Photos, Spreadsheets, or Word files. PalanTelex will automatically classify, extract, resolve, and generate all messages.</p>
+  </div>
+
+  <!-- MODAL 1: MULTI-DOCUMENT VERIFICATION & CONFIDENCE REVIEW MODAL -->
+  <div id="modal-review" class="hidden fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-xl shadow-2xl max-w-4xl w-full max-h-[90vh] flex flex-col overflow-hidden">
+      <!-- Modal Header -->
+      <div class="bg-slate-800 px-4 py-3 border-b border-slate-700 flex items-center justify-between">
+        <div class="flex items-center space-x-2.5">
+          <i class="fa-solid fa-clipboard-check text-sky-400 text-lg"></i>
+          <div>
+            <h3 class="text-sm font-bold text-white flex items-center gap-2">
+              <span>Document Extraction & Multi-Source Verification</span>
+              <span id="review-doc-count-badge" class="text-2xs px-2 py-0.5 rounded bg-blue-900 text-blue-300 border border-blue-700 font-mono">1 Doc</span>
+            </h3>
+            <p class="text-2xs text-slate-400" id="review-filename-label">Analyzing documents...</p>
+          </div>
+        </div>
+        <button onclick="closeModal('modal-review')" class="text-slate-400 hover:text-white text-lg">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Ingested Documents Strip -->
+      <div id="review-docs-chips-bar" class="bg-slate-950/70 px-4 py-2 border-b border-slate-800 flex items-center justify-between text-2xs overflow-x-auto">
+        <span class="text-slate-400 font-semibold uppercase tracking-wider mr-2 shrink-0">Merged Documents:</span>
+        <div id="review-docs-chips" class="flex flex-wrap gap-1.5 items-center flex-1">
+          <!-- Dynamic doc chips -->
+        </div>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-4 overflow-y-auto flex-1 space-y-4">
+        
+        <!-- Cross-flight warning alert (hidden by default) -->
+        <div id="review-mismatch-alert" class="hidden bg-red-950/50 border border-red-700 rounded-lg p-3 text-xs text-red-200 flex items-start gap-2">
+          <i class="fa-solid fa-triangle-exclamation text-red-400 text-base mt-0.5"></i>
+          <div>
+            <div class="font-bold text-red-300">Cross-Flight Mismatch Warning</div>
+            <div id="review-mismatch-msg" class="text-2xs mt-0.5">Uploaded documents appear to specify different flight identifiers.</div>
+          </div>
+        </div>
+
+        <!-- Cross-Document Reconciliation Alert in Modal -->
+        <div id="modal-cross-check-section" class="hidden rounded-lg p-3 border shadow-sm space-y-2 bg-amber-950/40 border-amber-600/70 text-amber-200">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-bold text-amber-300 flex items-center gap-1.5">
+              <i class="fa-solid fa-scale-unbalanced"></i>
+              <span>Cross-Document Operational Safety Reconciliations</span>
+            </h4>
+            <span id="modal-cross-check-badge" class="px-2 py-0.5 rounded text-2xs font-bold font-mono bg-amber-900/80 text-amber-300 border border-amber-700">0 Items</span>
+          </div>
+          <div id="modal-cross-check-items" class="space-y-1.5">
+            <!-- Dynamically populated via app.js -->
+          </div>
+        </div>
+
+        <!-- FOCUSED VERIFICATION CHECKLIST (Prioritizes Operator Attention) -->
+        <div id="review-checklist-section" class="bg-slate-800/70 border border-slate-700 rounded-lg p-3.5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-bold text-white flex items-center gap-2">
+              <i class="fa-solid fa-list-check text-sky-400"></i>
+              <span>Verification Checklist (Attention Required)</span>
+            </h4>
+            <span id="review-checklist-badge" class="text-2xs px-2 py-0.5 rounded font-mono font-bold bg-slate-700 text-slate-300">0 items</span>
+          </div>
+
+          <div id="review-checklist-items" class="space-y-2">
+            <!-- Dynamic checklist items (Conflicts, Ambiguities, Missing mandatory) -->
+          </div>
+        </div>
+
+        <!-- FULL EXTRACTED FIELDS LINEAGE TABLE (Collapsible) -->
+        <details id="review-full-table-details" class="text-xs bg-slate-950/50 p-3 rounded-lg border border-slate-800" open>
+          <summary class="cursor-pointer font-bold text-slate-300 hover:text-white flex items-center justify-between mb-2">
+            <span class="flex items-center gap-2">
+              <i class="fa-solid fa-table-list text-slate-400"></i>
+              <span>All Extracted Flight Parameters & Source Lineage</span>
+            </span>
+            <span class="text-2xs font-normal text-slate-400">Click to collapse/expand</span>
+          </summary>
+
+          <div class="overflow-x-auto mt-2">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-slate-800 text-slate-400 text-2xs uppercase tracking-wider font-semibold">
+                  <th class="py-2 px-3">Field</th>
+                  <th class="py-2 px-3">Value</th>
+                  <th class="py-2 px-3">Source Document</th>
+                  <th class="py-2 px-3">Method</th>
+                  <th class="py-2 px-3 text-right">Confidence</th>
+                </tr>
+              </thead>
+              <tbody id="review-fields-tbody" class="divide-y divide-slate-800 font-mono">
+                <!-- Dynamic rows -->
+              </tbody>
+            </table>
+          </div>
+        </details>
+
+        <!-- Raw Text Preview collapsible -->
+        <details class="text-2xs text-slate-400 bg-slate-950 p-2.5 rounded border border-slate-800">
+          <summary class="cursor-pointer font-bold text-slate-300 hover:text-white">View Raw Document Text Layer</summary>
+          <pre id="review-raw-text" class="mt-2 whitespace-pre-wrap font-mono max-h-48 overflow-y-auto text-slate-400 text-2xs p-2 bg-slate-900 rounded"></pre>
+        </details>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="bg-slate-800 px-4 py-3 border-t border-slate-700 flex items-center justify-between">
+        <button onclick="closeModal('modal-review')" class="px-3 py-1.5 rounded bg-slate-700 hover:bg-slate-600 text-xs font-semibold text-slate-300">
+          Cancel
+        </button>
+        <button id="btn-apply-review" class="px-4 py-1.5 rounded bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1.5 shadow">
+          <i class="fa-solid fa-check"></i>
+          <span>Confirm & Apply to Flight</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: PASTE RAW TEXT / ACARS MODAL -->
+  <div id="modal-paste" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-xl shadow-2xl max-w-2xl w-full flex flex-col overflow-hidden">
+      <div class="bg-slate-800 px-4 py-3 border-b border-slate-700 flex items-center justify-between">
+        <div class="flex items-center space-x-2">
+          <i class="fa-solid fa-paste text-emerald-400"></i>
+          <h3 class="text-sm font-bold text-white">Paste ACARS / Loadsheet Text</h3>
+        </div>
+        <button onclick="closeModal('modal-paste')" class="text-slate-400 hover:text-white text-lg">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="p-4 flex-1">
+        <p class="text-2xs text-slate-400 mb-2">Paste Loadsheet text from ACARS, email, or telex terminal here:</p>
+        <textarea id="paste-text-input" class="w-full h-64 p-3 ops-input rounded-md font-mono text-xs text-sky-300 resize-none focus:ring-1 focus:ring-sky-400" placeholder="e.g.: AIRASIA X LOADSHEET... LTFJ WMKK D7605... CP1/480..."></textarea>
+      </div>
+      <div class="bg-slate-800 px-4 py-3 border-t border-slate-700 flex items-center justify-between">
+        <button onclick="closeModal('modal-paste')" class="px-3 py-1.5 rounded bg-slate-700 hover:bg-slate-600 text-xs font-semibold text-slate-300">
+          Cancel
+        </button>
+        <button onclick="submitPastedText()" class="px-4 py-1.5 rounded bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold shadow">
+          Analyze Text
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: DOCUMENT PREVIEW MODAL -->
+  <div id="modal-doc-preview" class="hidden fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-xl shadow-2xl max-w-3xl w-full flex flex-col max-h-[85vh] overflow-hidden">
+      <div class="bg-slate-800 px-4 py-3 border-b border-slate-700 flex items-center justify-between shrink-0">
+        <div class="flex items-center space-x-2">
+          <i class="fa-solid fa-file-lines text-sky-400"></i>
+          <h3 class="text-sm font-bold text-white" id="preview-doc-title">Document Preview</h3>
+          <span id="preview-doc-type-badge" class="px-2 py-0.5 rounded text-2xs font-mono font-bold bg-blue-900 text-blue-200 border border-blue-700">LOADSHEET</span>
+        </div>
+        <button onclick="closeModal('modal-doc-preview')" class="text-slate-400 hover:text-white text-lg">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="p-4 flex-1 overflow-y-auto space-y-3">
+        <div class="flex items-center justify-between text-2xs text-slate-400 bg-slate-800/60 px-3 py-2 rounded border border-slate-700/60">
+          <div><span class="text-slate-500">Flight:</span> <span id="preview-flight-val" class="font-mono text-white font-bold">---</span></div>
+          <div><span class="text-slate-500">Date:</span> <span id="preview-date-val" class="font-mono text-white font-bold">---</span></div>
+          <div><span class="text-slate-500">Uploaded:</span> <span id="preview-time-val" class="font-mono text-slate-300">---</span></div>
+          <div><span class="text-slate-500">Size:</span> <span id="preview-size-val" class="font-mono text-slate-300">---</span></div>
+        </div>
+        <div>
+          <label class="block text-2xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Extracted Document Text & Layout</label>
+          <pre id="preview-doc-text" class="w-full h-80 p-3 bg-slate-950 border border-slate-800 rounded-md font-mono text-xs text-sky-300 overflow-auto whitespace-pre select-text"></pre>
+        </div>
+      </div>
+      <div class="bg-slate-800 px-4 py-3 border-t border-slate-700 flex items-center justify-between shrink-0">
+        <button onclick="closeModal('modal-doc-preview')" class="px-3 py-1.5 rounded bg-slate-700 hover:bg-slate-600 text-xs font-semibold text-slate-300">
+          Close
+        </button>
+        <div class="flex items-center space-x-2">
+          <button id="btn-preview-reparse" class="px-3.5 py-1.5 rounded bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shadow flex items-center gap-1.5">
+            <i class="fa-solid fa-rotate"></i>
+            <span>Re-Parse & Apply to Flight</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast-container"></div>
+
+  <script src="/static/js/app.js?v=1.7"></script>
+</body>
+</html>

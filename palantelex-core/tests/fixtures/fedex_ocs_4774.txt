@@ -1,0 +1,260 @@
+=====PAGE 1=====
+
+ UPPER DECK                  ONLOAD CONTROL SHEET            TIME PRINTED:13:16 Z
+
+ FLT: 4774-09   LEG DATE: 10/09/26  ORG: SAW    DEST: CDG   EST BLK OUT: _______
+ EQP: B737-800      TAIL: OE-IXK
+ PRA:         OGUZHAN ORAL          EMP NO:0006255132   ASSIGNED GATE: _________
+
+ ANTI-TIP CHECK (BEFORE ON/OFFLOAD):__________________________EMP NO:___________
+
+ ANTI-TIP CHECK (BEFORE ON/OFFLOAD):__________________________EMP NO:___________
+ ANTI-TIP CHECK (BEFORE ON/OFFLOAD):__________________________EMP NO:___________
+ TWO ANTI-TIP CHECK SIGNATURES REQUIRED BETWEEN ALL ONLOAD CONTROL SHEETS (OCS);
+ THREE ANTI-TIP CHECK SIGNATURES REQUIRED IF RAMP OPS INSTALLS NOSE TETHER.
+
+                       VER                        VER                        VER
+ POS    ULD     WEIGHT CHK  POS    ULD     WEIGHT CHK  POS    ULD     WEIGHT CHK
+                 (LBS)                      (LBS)                      (LBS)
+
+
+                            A   PAG28781FX  3,726 LCK
+
+                            B   SAA32054FX  2,977 LCK
+                            C   SAA34396FX  1,841 LCK
+
+                            D   AAA10582FX  4,366 LCK
+
+                            E   SAA36206FX  4,244 LCK
+
+                            F   SAA30207FX  4,024 LCK
+
+                            G   SAA36778FX  6,350 LCK
+
+                            H   SAA32363FX  3,991 LCK
+
+                            J   AAA10618FX  4,895 LCK
+                            K   SAA33243FX  3,847 LCK
+
+                            L   PAG27306FX  3,396 LCK
+
+                            M   AKE62957FX  1,279 LCK
+
+ LOAD VERIFIER SIGNATURE: ____________________________________EMP NO:___________
+
+
+ LOAD CAPTAIN SIGNATURE: _____________________________________EMP NO:___________
+
+ OCS CHECK: ULD ASSET & WEIGHT MATCH CLOSEOUT SLIP; WEIGHT WRITTEN IN; ULD IS
+ LOADED IN CORRECT POSITION PER OCS; LOAD POSITION LOCKS ARE ENGAGED; VER CHK
+ INITIALED. OCS DATA VERIFIED BETWEEN LOAD VERIFIER & LOAD CAPTAIN DURING LOAD.
+ SYSTEM SAFETY CHECK (LOAD CAPTAIN ONLY): ULD IS LEVEL-LOADED (IF VISIBLE);
+ CONTAINER IS SERVICEABLE (EXTERIOR) & DOORS ENGAGED/SECURED; PALLET IS
+ SERVICEABLE, HAS STABLE LOAD, BUILT TO PROPER HGT, NET LOCKS ENGAGED,
+ NET TIGHT & HAS TSO TAG, & PROPER LASH CORDS ARE SECURE.
+
+
+
+
+
+
+
+
+
+
+
+=====PAGE 2=====
+
+ FWD LWR DEC                 ONLOAD CONTROL SHEET            TIME PRINTED:13:16 Z
+
+ FLT: 4774-09   LEG DATE: 10/09/26  ORG: SAW    DEST: CDG   EST BLK OUT: _______
+ EQP: B737-800      TAIL: OE-IXK
+ PRA:         OGUZHAN ORAL          EMP NO:0006255132   ASSIGNED GATE: _________
+ ANTI-TIP CHECK (BEFORE ON/OFFLOAD):__________________________EMP NO:___________
+
+ ANTI-TIP CHECK (BEFORE ON/OFFLOAD):__________________________EMP NO:___________
+
+ ANTI-TIP CHECK (BEFORE ON/OFFLOAD):__________________________EMP NO:___________
+ TWO ANTI-TIP CHECK SIGNATURES REQUIRED BETWEEN ALL ONLOAD CONTROL SHEETS (OCS);
+ THREE ANTI-TIP CHECK SIGNATURES REQUIRED IF RAMP OPS INSTALLS NOSE TETHER.
+
+
+
+
+ ------------WEIGHT(LBS)-  ------------WEIGHT(LBS)-  ------------WEIGHT(LBS)-
+ F1  VOID               0  F2  VOID               0  F3                 1,653  ------
+ ------------------  ------------------------  ------------------------
+  +/- ___________ _______   +/- ___________ _______   ==> BLK000347       80>
+
+  +/- ___________ _______   +/- ___________ _______   ==> BLK000341      543>
+
+  +/- ___________ _______   +/- ___________ _______   ==> BLK000342      496>
+
+  +/- ___________ _______   +/- ___________ _______   ==> BLK000343      534>
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+ TOTAL OUT WT     _____                     _____                     _____
+          _____
+ LMC (A2 ONLY)                             _____
+
+ A-BELLY LOAD CAPTAIN: _______________________________________EMP NO: __________
+
+ LOAD SIGNATURES CONFIRM LOCKS/NETS ENGAGED AND LOAD VERIFIED BY COMPARING BULK
+ CLOSEOUT SLIPS TO OCS.
+
+ LOAD VERIFICATION OF RED LINE: ______________________________EMP NO: __________
+
+ RAMP MANAGER, RAMP AGENT, TEAM LEADER OR INTERNATIONAL EQUIVALENT (ACTING IN
+ LEADERSHIP ROLE).
+
+
+
+
+
+
+
+
+
+
+=====PAGE 3=====
+
+ AFT LWR DECK                ONLOAD CONTROL SHEET            TIME PRINTED:13:16 Z
+
+ FLT: 4774-09   LEG DATE: 10/09/26  ORG: SAW    DEST: CDG   EST BLK OUT: _______
+ EQP: B737-800      TAIL: OE-IXK
+ PRA:         OGUZHAN ORAL          EMP NO:0006255132   ASSIGNED GATE: _________
+ ANTI-TIP CHECK (BEFORE ON/OFFLOAD):__________________________EMP NO:___________
+
+ ANTI-TIP CHECK (BEFORE ON/OFFLOAD):__________________________EMP NO:___________
+
+ ANTI-TIP CHECK (BEFORE ON/OFFLOAD):__________________________EMP NO:___________
+ TWO ANTI-TIP CHECK SIGNATURES REQUIRED BETWEEN ALL ONLOAD CONTROL SHEETS (OCS);
+ THREE ANTI-TIP CHECK SIGNATURES REQUIRED IF RAMP OPS INSTALLS NOSE TETHER.
+
+
+
+
+ ------------WEIGHT(LBS)-  ------------WEIGHT(LBS)-  ------------WEIGHT(LBS)-
+ A1                 1,861  A2  VOID               0  A3  VOID               0  ------
+ ------------------  ------------------------  ------------------------
+  ==> BLK000346      516>   +/- ___________ _______   +/- ___________ _______
+
+  ==> BLK000344      679>   +/- ___________ _______   +/- ___________ _______
+
+  ==> BLK000345      666>   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+  +/- ___________ _______   +/- ___________ _______   +/- ___________ _______
+
+ TOTAL OUT WT     _____                     _____                     _____
+          _____
+ LMC (A2 ONLY)                             _____
+
+ A-BELLY LOAD CAPTAIN: _______________________________________EMP NO: __________
+
+ LOAD SIGNATURES CONFIRM LOCKS/NETS ENGAGED AND LOAD VERIFIED BY COMPARING BULK
+ CLOSEOUT SLIPS TO OCS.
+
+ LOAD VERIFICATION OF RED LINE: ______________________________EMP NO: __________
+
+ RAMP MANAGER, RAMP AGENT, TEAM LEADER OR INTERNATIONAL EQUIVALENT (ACTING IN
+ LEADERSHIP ROLE).
+
+
+
+
+
+
+
+
+
+
+=====PAGE 4=====
+
+                       COMPARTMENT ONLOAD VERIFICATION       TIME PRINTED:13:16 Z
+
+ FLT: 4774-09   LEG DATE: 10/09/26  ORG: SAW    DEST: CDG   EST BLK OUT: _______
+ EQP: B737-800      TAIL: OE-IXK
+ PRA:         OGUZHAN ORAL          EMP NO:0006255132   ASSIGNED GATE: _________
+
+
+
+ UPON COMPLETION OF ONLOAD, LOAD CAPTAIN NOTIFIES THE RAMP AGENT, TEAM LEADER,
+ RAMP MANAGER OR INTERNATIONAL EQUIVALENT, THAT THE ONLOAD INSTRUCTIONS HAVE BEEN
+ COMPLETED. SIGNATURE CONFIRMS THAT RAMP AGENT, TEAM LEADER, RAMP MANAGER OR
+ INTERNATIONAL EQUIVALENT PHYSICALLY VERIFIED THE COMPARTMENT IS EITHER VOID OR
+ CONTAINS BULK CARGO AND REFLECTS THE ONLOAD CONTROL SHEETS USED IN THE
+ LOAD OF THE AIRCRAFT IN TERMS OF WHAT IS VISIBLE FROM THE COMPARTMENT DOORWAY.
+
+
+ FORWARD BELLY: ____________________________________________/ E#: _____________
+              (_) CHECK IF VOID    /    (_) CHECK IF FULL / PARTIAL LOAD
+
+
+ AFT BELLY: ________________________________________________/ E#: _____________
+
+              (_) CHECK IF VOID    /    (_) CHECK IF FULL / PARTIAL LOAD
+
+
+
+ FILE THIS FORM IN THE OUTBOUND RAMP PAPERWORK ENVELOPE.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
