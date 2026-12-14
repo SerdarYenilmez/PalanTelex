@@ -36,7 +36,6 @@ app.add_middleware(
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 STATIC_DIR = os.path.join(BASE_DIR, "static")
-SAMPLE_DIR = os.path.join(BASE_DIR, "sample_data")
 
 database.init_db()
 template_engine = TemplateEngine()
@@ -291,113 +290,6 @@ async def api_restore_flight(flight_id: str):
     """Restore soft-deleted flight."""
     ok = database.restore_flight(flight_id)
     return {"success": ok}
-
-@app.get("/api/samples")
-async def api_get_samples():
-    """Lists available preloaded sample flight documents."""
-    samples = [
-        {
-            "id": "airasia_x_d7605",
-            "name": "AirAsia X — D7605 (LTFJ-WMKK / A330-343 Loadsheet)",
-            "file": "airasia_x_d7605.pdf",
-            "description": "Widebody A330 loadsheet. 316 Passengers, AKE container distribution and complete LDM/CPM/UCM."
-        },
-        {
-            "id": "airasia_breakup_form_d7605",
-            "name": "AirAsia X — Break-Up Form (Handwritten Trip Info)",
-            "file": "airasia_breakup_form_d7605.jpg",
-            "description": "Handwritten pen form. D7605, SAW-KUL, 338+1 Pax, C:11, Y:327+1, 201 pcs / 3355 kg baggage, 9/131 crew bag."
-        },
-        {
-            "id": "airasia_lir_filled_d7605",
-            "name": "AirAsia X — A330 LIR (Handwritten Loading Plan)",
-            "file": "airasia_lir_filled_d7605.pdf",
-            "description": "Handwritten A330 Loading Instruction Report. 7 AKE/PMC containers + Bulk 52 (7 pcs). Automatic dynamic gross weight formula."
-        },
-        {
-            "id": "sample_bundle_d7605",
-            "name": "Full Operational Flight Bundle (D7605: Loadsheet + Break-Up Form + LIR)",
-            "file": "bundle",
-            "description": "Demonstrates full 3-document auto-fusion: Loadsheet + Handwritten Break-Up Form + Handwritten LIR with automated cross-check reconciliation."
-        },
-        {
-            "id": "kuwait_airways_ku158",
-            "name": "Kuwait Airways — KU158 (SAW-KWI / Widebody)",
-            "file": "kuwait_airways_ku158.pdf",
-            "description": "Standard IATA loadsheet. 236 Pax (32 Business / 204 Economy), 8846kg payload in compartments 3, 4, 5."
-        },
-        {
-            "id": "flynas_556",
-            "name": "Flynas — XY556 (LTFJ-OEJN / A320)",
-            "file": "flynas_556.pdf",
-            "description": "Narrowbody A320 loadsheet. 177 Passengers, 4 compartment load distribution."
-        },
-        {
-            "id": "fly_baghdad_fyc486",
-            "name": "Fly Baghdad — FYC486 (Scanned Image PDF)",
-            "file": "fly_baghdad_fyc486.pdf",
-            "description": "Scanned camera/paper loadsheet. Processed via local Windows Media OCR."
-        }
-    ]
-    return samples
-
-@app.post("/api/samples/load/{sample_id}")
-async def api_load_sample(sample_id: str):
-    """Loads sample document(s) directly into the system."""
-    if sample_id == "sample_bundle_d7605":
-        # Load the 3-document flight package
-        lds_path = os.path.join(SAMPLE_DIR, "airasia_x_d7605.pdf")
-        bf_path = os.path.join(SAMPLE_DIR, "airasia_breakup_form_d7605.jpg")
-        lir_path = os.path.join(SAMPLE_DIR, "airasia_lir_filled_d7605.pdf")
-
-        files_to_merge = []
-        if os.path.exists(lds_path):
-            with open(lds_path, "rb") as f:
-                files_to_merge.append((f.read(), "airasia_x_d7605.pdf"))
-        if os.path.exists(bf_path):
-            with open(bf_path, "rb") as f:
-                files_to_merge.append((f.read(), "airasia_breakup_form_d7605.jpg"))
-        if os.path.exists(lir_path):
-            with open(lir_path, "rb") as f:
-                files_to_merge.append((f.read(), "airasia_lir_filled_d7605.pdf"))
-
-        res = process_and_merge_documents(files_to_merge)
-        return res
-
-    elif sample_id in ["airasia_breakup_form_d7605", "airasia_lir_filled_d7605"]:
-        fname = f"{sample_id}.jpg" if "jpg" in sample_id or "breakup" in sample_id else f"{sample_id}.pdf"
-        fpath = os.path.join(SAMPLE_DIR, fname)
-        if os.path.exists(fpath):
-            with open(fpath, "rb") as f:
-                res = process_and_merge_documents([(f.read(), fname)])
-                return res
-
-    sample_files = {
-        "kuwait_airways_ku158": "kuwait_airways_ku158.pdf",
-        "airasia_x_d7605": "airasia_x_d7605.pdf",
-        "flynas_556": "flynas_556.pdf",
-        "fly_baghdad_fyc486": "fly_baghdad_fyc486.pdf",
-        "airasia_breakup_form_d7605": "airasia_breakup_form_d7605.jpg",
-        "airasia_lir_filled_d7605": "airasia_lir_filled_d7605.pdf",
-        "sample_messages": "sample_messages_d7605.txt"
-    }
-    filename = sample_files.get(sample_id)
-    if not filename:
-        raise HTTPException(status_code=404, detail="Sample file not found.")
-
-    path = os.path.join(SAMPLE_DIR, filename)
-    if not os.path.exists(path):
-        raise HTTPException(status_code=404, detail="Sample file does not exist.")
-
-    with open(path, "rb") as f:
-        content = f.read()
-
-    extracted_text, method, err = extract_text_from_file(content, filename)
-    if err:
-        raise HTTPException(status_code=500, detail=err)
-
-    parsed = parse_loadsheet_text(extracted_text, filename=filename, method=method)
-    return parsed
 
 @app.post("/api/export-messages")
 async def api_export_messages(flight: FlightMaster):

@@ -151,8 +151,8 @@ def extract_loadsheet_data(text: str, filename: str) -> Tuple[Dict[str, Extracte
                     
                     rest_str = " ".join(rest_tokens)
                     
-                    # Flight number & Date (e.g. KU158/10, D7605/27SEP/2026, 556)
-                    flt_date_m = re.search(r'\b([A-Z0-9]{2,8})/(\d{1,2}[A-Za-z]{3})(?:/(\d{2,4}))?\b', rest_str)
+                    # Flight number & Date (e.g. KU158/10, D7605/27SEP/2026, HV901/15NOV2026, 556)
+                    flt_date_m = re.search(r'\b([A-Z0-9]{2,8})/(\d{1,2}[A-Za-z]{3})(?:/?(\d{2,4}))?\b', rest_str)
                     flt_day_m = re.search(r'\b([A-Z0-9]{3,8})/(\d{1,2})\b', rest_str)
                     
                     if flt_date_m and not flt_date_m.group(1).startswith("CP"):

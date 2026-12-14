@@ -155,17 +155,6 @@ function setupEventListeners() {
     });
   }
 
-  // Sample dropdown
-  const sampleBtn = document.getElementById("btn-samples");
-  const sampleMenu = document.getElementById("sample-dropdown-menu");
-  sampleBtn.addEventListener("click", (e) => {
-    e.stopPropagation();
-    sampleMenu.classList.toggle("hidden");
-  });
-  document.addEventListener("click", () => {
-    sampleMenu.classList.add("hidden");
-  });
-
   // Theme toggle
   document.getElementById("btn-theme-toggle").addEventListener("click", toggleTheme);
 
@@ -395,7 +384,7 @@ function renderCleanValidationUI() {
       <div class="text-slate-400 text-xs text-center py-8">
         <i class="fa-solid fa-file-circle-check text-3xl text-slate-600 mb-2"></i>
         <div class="font-medium text-slate-300">Clean Flight Form Ready</div>
-        <div class="text-2xs text-slate-500 mt-1">Upload operational documents, select a sample flight, or fill in fields manually.</div>
+        <div class="text-2xs text-slate-500 mt-1">Upload operational documents or fill in fields manually.</div>
       </div>
     `;
   }
@@ -856,26 +845,6 @@ async function submitPastedText() {
     loadUploadedFilesList();
   } catch (err) {
     showToast("Text analysis error: " + err.message, "error");
-  }
-}
-
-// Load preloaded sample (single or multi-doc flight bundle)
-async function loadSample(sampleId) {
-  document.getElementById("sample-dropdown-menu").classList.add("hidden");
-  showToast("Loading operational flight document(s)...", "info");
-
-  try {
-    const res = await fetch(`/api/samples/load/${sampleId}`, { method: "POST" });
-    if (!res.ok) throw new Error("Could not load sample");
-    const data = await res.json();
-    if (data.merged_flight) {
-      openMultiDocReviewModal(data);
-    } else {
-      openReviewModal(data);
-    }
-    loadUploadedFilesList();
-  } catch (err) {
-    showToast(err.message, "error");
   }
 }
 
@@ -1436,7 +1405,7 @@ function renderUploadedFilesList(files) {
   if (!files || files.length === 0) {
     container.innerHTML = `
       <div id="uploaded-files-empty" class="text-center py-2 text-slate-500 text-2xs">
-        No documents uploaded yet. Upload documents or pick a sample to view history.
+        No documents uploaded yet. Upload documents to view history.
       </div>
     `;
     return;

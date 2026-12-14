@@ -29,75 +29,6 @@
 
     <!-- ACTION BUTTONS -->
     <div class="flex items-center space-x-2">
-      <!-- Quick Sample Loader Dropdown -->
-      <div class="relative inline-block text-left" id="sample-dropdown-wrapper">
-        <button id="btn-samples" class="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition">
-          <i class="fa-solid fa-file-invoice text-sky-400"></i>
-          <span>Sample Documents</span>
-          <i class="fa-solid fa-chevron-down text-slate-400 text-2xs"></i>
-        </button>
-        <div id="sample-dropdown-menu" class="hidden absolute right-0 mt-1 w-72 rounded-md shadow-xl bg-slate-800 border border-slate-700 z-50 py-1 divide-y divide-slate-700">
-          <button onclick="loadSample('sample_bundle_d7605')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between border-b border-slate-700/60">
-            <div>
-              <div class="font-bold text-emerald-400 flex items-center gap-1.5">
-                <i class="fa-solid fa-layer-group text-emerald-400"></i>
-                <span>Flight D7605 Full Bundle (3 Docs)</span>
-              </div>
-              <div class="text-slate-400 text-2xs">Loadsheet + Break-Up Form + LIR</div>
-            </div>
-            <i class="fa-solid fa-arrow-right text-slate-500"></i>
-          </button>
-          <button onclick="loadSample('airasia_breakup_form_d7605')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
-            <div>
-              <div class="font-bold text-pink-400 flex items-center gap-1.5">
-                <i class="fa-solid fa-pen-fancy text-pink-400"></i>
-                <span>AirAsia X — Break-Up Form (Handwritten)</span>
-              </div>
-              <div class="text-slate-400 text-2xs">338+1 Pax • C:11, Y:327 • 201 pcs / 3355 kg</div>
-            </div>
-            <i class="fa-solid fa-arrow-right text-slate-500"></i>
-          </button>
-          <button onclick="loadSample('airasia_lir_filled_d7605')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
-            <div>
-              <div class="font-bold text-indigo-400 flex items-center gap-1.5">
-                <i class="fa-solid fa-boxes-stacked text-indigo-400"></i>
-                <span>AirAsia X — A330 LIR (Handwritten)</span>
-              </div>
-              <div class="text-slate-400 text-2xs">8 Lower Deck Positions • Auto Gross Weights</div>
-            </div>
-            <i class="fa-solid fa-arrow-right text-slate-500"></i>
-          </button>
-          <button onclick="loadSample('airasia_x_d7605')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
-            <div>
-              <div class="font-bold text-sky-400">AirAsia X — D7605 Loadsheet</div>
-              <div class="text-slate-400 text-2xs">LTFJ-WMKK • A330-343 • 316 Pax</div>
-            </div>
-            <i class="fa-solid fa-arrow-right text-slate-500"></i>
-          </button>
-          <button onclick="loadSample('flynas_556')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
-            <div>
-              <div class="font-bold text-amber-400">Flynas — XY556</div>
-              <div class="text-slate-400 text-2xs">LTFJ-OEJN • A320 • 177 Pax</div>
-            </div>
-            <i class="fa-solid fa-arrow-right text-slate-500"></i>
-          </button>
-          <button onclick="loadSample('kuwait_airways_ku158')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
-            <div>
-              <div class="font-bold text-blue-400">Kuwait Airways — KU158</div>
-              <div class="text-slate-400 text-2xs">SAW-KWI • 32J246Y • 236 Pax • 8846kg Payload</div>
-            </div>
-            <i class="fa-solid fa-arrow-right text-slate-500"></i>
-          </button>
-          <button onclick="loadSample('fly_baghdad_fyc486')" class="w-full text-left px-3 py-2 text-xs text-slate-200 hover:bg-slate-700 flex items-center justify-between">
-            <div>
-              <div class="font-bold text-purple-400">Fly Baghdad — FYC486</div>
-              <div class="text-slate-400 text-2xs">Scanned Image PDF • Local Windows OCR</div>
-            </div>
-            <i class="fa-solid fa-arrow-right text-slate-500"></i>
-          </button>
-        </div>
-      </div>
-
       <!-- Paste Text / ACARS button -->
       <button id="btn-paste-modal" class="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition">
         <i class="fa-solid fa-paste text-emerald-400"></i>
@@ -194,7 +125,7 @@
             <!-- Document List Container -->
             <div id="uploaded-files-list" class="space-y-1.5 max-h-48 overflow-y-auto pr-1">
               <div id="uploaded-files-empty" class="text-center py-2 text-slate-500 text-2xs">
-                No documents uploaded yet. Upload documents or pick a sample to view history.
+                No documents uploaded yet. Upload documents to view history.
               </div>
             </div>
           </div>

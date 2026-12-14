@@ -199,7 +199,6 @@ SI ALL ULDS INSPECTED AND SERVICEABLE
 
 *(Note: `ornekler/loading_plan_hv901.csv` is also provided as a CSV alternative to `loading_plan_hv901.txt`.)*
 
-## Screenshot
+## Screenshots
 
-<!-- Placeholder: replace with a real screenshot once captured, e.g. docs/screenshot.png -->
-![PalanTelex Web Interface Placeholder](docs/screenshot-placeholder.png)
+![PalanTelex Web Interface](docs/screenshot.png)
